@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Landing Scroll Effect</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+  }
+
+  /* HEADER */
+  header {
+    position: sticky;
+    top: 0;
+    height: 80px;
+    background: #111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+  }
+
+  /* MAIN WRAPPER */
+  main {
+    min-height: 200vh; /* creates scroll */
+    display: flex;
+    justify-content: center;
+  }
+
+  /* CENTER TEXT */
+  .center-text {
+    color: black;
+    position: sticky;
+    top: 50%;
+    /* transform: translateY(-50%); */
+    font-size: 3rem;
+    font-weight: bold;
+
+    animation: hideText linear;
+    animation-timeline: view();
+    animation-range: exit 0% exit 50%;
+  }
+
+  @keyframes hideText {
+    from {
+      opacity: 1;
+      transform: translateY(50%);
+    }
+    to {
+      opacity: 0;
+      transform: translateY(90%);
+    }
+  }
+
+  /* FOOTER */
+  footer {
+    height: 80px;
+    background: #111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  Navbar
+</header>
+
+<main>
+  <div class="center-text"  style="border: 2px solid red; color: #111;">
+    Center Text Lorem ipsum dolor sit amet, consectetur adipisicing elit. Incidunt, animi omnis ratione voluptatibus quaerat alias, asperiores aperiam placeat nemo earum ducimus non esse dolores consequatur molestias eveniet dignissimos aspernatur deserunt!
+  </div>
+</main>
+
+<footer>
+  Footer
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.zero {
+    margin: 0%;
+    padding: 0%;
+}
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.border {
+    border: 2px solid red;
+}
+
+.body {
+    background: linear-gradient(90deg, #ffffff 50%, #000000 50%);
+    height: 152vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    position: relative;
+
+}
+/* Hero Section */
+.hero-section {
+    height: 105vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+/* Navbar */
+.navbar {
+    width: 100vw;
+    height: 55px;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 1;
+}
+
+.logo {
+    font-family: "Vast Shadow", serif;
+    font-size: 18px;
+}
+
+.keys {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    font-family: "Kodchasan", sans-serif;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+}
+
+/* Name & Profession */
+.name-pro {
+    height: 82vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#name {
+    margin: 0;
+    padding: 0%;
+    font-size: 50px;
+    color: white;
+    mix-blend-mode: difference;
+    width: 60%;
+    margin-left: 40px;
+    font-family: "Vast Shadow", serif;
+}
+
+/* Profession marquee */
+.profession-wrapper {
+    width: 100vw;
+    overflow: hidden;
+    color: rgb(255, 255, 255);
+    mix-blend-mode: difference;
+}
+
+.profession-track {
+    display: flex;
+    width: max-content;
+    animation: moving 7s linear infinite;
+}
+
+.profession {
+    font-size: 130px;
+    font-family: "Vast Shadow", serif;
+    white-space: nowrap;
+    padding-right: 80px;
+    display: inline;
+}
+
+/* Animation */
+@keyframes moving {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Experience / Reviews */
+.exp-rev {
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+/* Review Icon and Comment */
+.review-icon {
+    /* border: 2px solid;/ */
+    height: 36px;
+    width: 36px;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+.rev p {
+    /* border: 2px solid; */
+    width: 60%;
+    font-family: "Kodchasan", sans-serif;
+    font-size: 15px;
+}
+
+/* Experience */
+.exp {
+    color: white;
+    /* border: 2px solid white; */
+}
+.stars {
+    margin-bottom: 25px;
+    font-size: 25px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.292);
+}
+.exp p{
+    font-size: 38px;
+    font-family: "Kodchasan", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#experience {
+    font-size: 15px;
+    text-align: end;
+    margin: 0;
+    padding: 0;
+}
+.character {
+    height: auto;
+    position: absolute;
+    width: 98vw;
+}
+.character img {
+    width: 100%;
+    z-index: -1;
+}
